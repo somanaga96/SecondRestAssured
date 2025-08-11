@@ -1,0 +1,69 @@
+[
+  {
+    "collegeId": 1,
+    "collegeName": "IIT Madras",
+    "bookCount": 500,
+    "library": {
+      "libraryId": 1,
+      "libraryName": "Main Campus Library",
+      "books": [
+        {
+          "bookId": 1,
+          "bookName": "Java",
+          "status": true
+        },
+        {
+          "bookId": 2,
+          "bookName": "c",
+          "status": false
+        }
+      ]
+    }
+  },
+  {
+    "collegeId": 2,
+    "collegeName": "IIT pune",
+    "bookCount": 200,
+    "library": {
+      "libraryId": 2,
+      "libraryName": "Campus Library",
+      "books": [
+        {
+          "bookId": 3,
+          "bookName": "c++",
+          "status": true
+        },
+        {
+          "bookId": 4,
+          "bookName": "goan",
+          "status": false
+        }
+      ]
+    }
+  },
+  {    "id": 3,
+    "collegeName": "sms",
+    "bookCount": 300,
+    "library": {
+      "id": 3,
+      "libraryName": "foodLibrary",
+      "books": [
+        {
+          "status": false,
+          "bookName": "angular",
+          "id": 1
+        },
+        {
+          "status": true,
+          "bookName": ".net",
+          "id": 2
+        },
+        {
+          "status": true,
+          "bookName": "c#",
+          "id": 3
+        }
+      ]
+    }
+  }
+]
